@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "game",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "game"],
+      "port": 5173
+    },
+    {
+      "name": "webgl",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8090", "--directory", "unity-client/My project/Builds/WebGL"],
+      "port": 8090
+    }
+  ]
+}

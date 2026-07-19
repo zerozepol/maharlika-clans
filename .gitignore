@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+game/dist/
+
+# Secrets — HUWAG i-commit kailanman
+.env
+*.key
+
+# Hardhat
+contracts/artifacts/
+contracts/cache/
+
+# Unity — generated files lang ang ini-ignore; ang Assets/ at ProjectSettings/ ay kasama
+unity-client/My project/Library/
+unity-client/My project/Temp/
+unity-client/My project/Logs/
+unity-client/My project/obj/
+unity-client/My project/UserSettings/
+unity-client/My project/Builds/
+unity-client/My project/*_BurstDebugInformation_DoNotShip/
+*.csproj
+*.sln
+.vs/
+.idea/

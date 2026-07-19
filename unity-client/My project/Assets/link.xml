@@ -1,0 +1,9 @@
+<linker>
+  <!-- Lahat ng game objects ay runtime-generated; walang scene references kaya
+       pilitin ang linker na panatilihin ang mga module na ito -->
+  <assembly fullname="UnityEngine.PhysicsModule" preserve="all"/>
+  <assembly fullname="UnityEngine.ParticleSystemModule" preserve="all"/>
+  <assembly fullname="UnityEngine.AnimationModule" preserve="all"/>
+  <assembly fullname="UnityEngine.CoreModule" preserve="all"/>
+  <assembly fullname="UnityEngine.IMGUIModule" preserve="all"/>
+</linker>
